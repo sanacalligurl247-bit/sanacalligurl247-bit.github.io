@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RingBack Co. — Services &amp; Pricing (DRAFT — Nov 27, 2026 — NOT LIVE)</title>
+<style>
+  :root{
+    --ink:#14231f; --muted:#50655c; --paper:#ffffff; --wash:#f0f6f2;
+    --accent:#175c40; --accent-dark:#0b1f1b; --gold:#d9a41b;
+    --line:#c9dbd5; --card:#ffffff; --radius:18px;
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  body{font-family:'Archivo',system-ui,-apple-system,'Segoe UI',sans-serif; color:var(--ink); background:var(--paper); line-height:1.55;}
+  .wrap{max-width:1060px; margin:0 auto; padding:0 22px;}
+  header{border-bottom:1px solid var(--line); background:#fff; position:sticky; top:0; z-index:5;}
+  .nav{display:flex; align-items:center; justify-content:space-between; padding:14px 0;}
+  .brand{font-weight:800; font-size:22px; letter-spacing:-.02em;}
+  .brand span{color:var(--accent);}
+  .brand a{color:inherit; text-decoration:none;}
+  .nav nav a{color:var(--muted); text-decoration:none; margin-left:20px; font-size:15px; font-weight:600;}
+  .btn{display:inline-block; background:var(--accent); color:#fff; font-weight:700; text-decoration:none; padding:13px 24px; border-radius:999px; font-size:16px;}
+  .btn:hover{background:var(--accent-dark);}
+  .btn.small{padding:9px 18px; font-size:15px;}
+  .btn.ghost{background:#fff; color:var(--accent); border:2px solid var(--accent);}
+  section{padding:64px 0;}
+  section.wash{background:var(--wash);}
+  .eyebrow{font-size:13px; font-weight:700; letter-spacing:.14em; text-transform:uppercase; color:var(--accent); margin-bottom:12px;}
+  h1{font-size:clamp(34px,5.4vw,58px); line-height:1.06; letter-spacing:-.025em; font-weight:800;}
+  h2{font-size:clamp(26px,3.6vw,38px); line-height:1.15; letter-spacing:-.02em; font-weight:800; margin-bottom:14px;}
+  h3{font-size:19px; font-weight:700; margin-bottom:6px;}
+  p.lede{font-size:19px; color:var(--muted); max-width:44em;}
+  .hero{padding:72px 0 40px;}
+  .hero p.lede{margin:22px 0 0;}
+  .fineprint{font-size:14px; color:var(--muted); margin-top:16px; max-width:46em;}
+  /* service rows */
+  .svc{display:grid; grid-template-columns:1fr auto; gap:8px 30px; align-items:start; background:#fff; border:1px solid var(--line); border-radius:22px; padding:28px; margin-top:18px;}
+  .svc.hero-card{border:2px solid var(--accent); box-shadow:0 12px 30px rgba(11,31,27,.12);}
+  .svc .tag{font-size:12px; font-weight:800; letter-spacing:.1em; text-transform:uppercase; color:var(--accent);}
+  .svc p{color:var(--muted); margin-top:6px; max-width:38em;}
+  .svc .side{text-align:right;}
+  .price{font-size:34px; font-weight:800; letter-spacing:-.02em; white-space:nowrap;}
+  .price small{font-size:16px; color:var(--muted); font-weight:600;}
+  .svc .side .btn{margin-top:12px;}
+  .svc .note{grid-column:1 / -1; font-size:14px; color:var(--muted); border-top:1px dashed var(--line); padding-top:12px;}
+  .inbox-note{margin-top:26px; background:#fff8e8; border:1px solid #eed9a4; border-radius:14px; padding:16px 20px; font-size:15.5px;}
+  footer{border-top:1px solid var(--line); padding:36px 0 46px; color:var(--muted); font-size:14.5px;}
+  footer .brand{color:var(--ink); font-size:19px;}
+  @media (max-width:820px){
+    .svc{grid-template-columns:1fr;}
+    .svc .side{text-align:left;}
+    .nav nav{display:none;}
+    section{padding:44px 0;}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <div class="brand"><a href="index.html">RingBack <span>Co.</span></a></div>
+    <nav>
+      <a href="index.html#eve">Meet Eve</a>
+      <a href="index.html#check">The free check</a>
+      <a href="index.html#faq">Questions?</a>
+    </nav>
+    <a class="btn small" href="https://tally.so/r/BEaDAK">Get the free check</a>
+  </div>
+</header>
+
+<!-- SERVICES & PRICING — every offer, most expensive to least -->
+<section class="hero">
+  <div class="wrap">
+    <div class="eyebrow">Services &amp; pricing</div>
+    <h1>Everything we sell, priced in the open.</h1>
+    <p class="lede">Every service RingBack offers, on one page, starting with the free check — no &ldquo;call for pricing,&rdquo; no meeting required to start. Most shops start with the free check at the top of this page and climb only if the rung below earns it.</p>
+  </div>
+</section>
+
+<section style="padding-top:12px;">
+  <div class="wrap">
+
+    <div class="svc">
+      <div>
+        <div class="tag">Start here · Free</div>
+        <h3 style="margin-top:8px;">Free AI Visibility Check</h3>
+        <p>One page, by email: does Google&rsquo;s AI name your shop for your trade in your town, can the customer finish booking, and is your ChatGPT profile claimed? If the answer is &ldquo;you&rsquo;re fine,&rdquo; the page says that too.</p>
+      </div>
+      <div class="side">
+        <div class="price">Free</div>
+        <a class="btn" href="index.html#check">Get the free check</a>
+      </div>
+    </div>
+
+    <div class="svc">
+      <div>
+        <div class="tag">Monitoring only · Monthly</div>
+        <h3 style="margin-top:8px;">Lookout</h3>
+        <p>We watch your standing — visibility, listings, reviews — and flag it when something changes. Monitoring only: we make no changes to your accounts.</p>
+      </div>
+      <div class="side">
+        <div class="price">$149<small>/mo</small></div>
+        <a class="btn" href="https://buy.stripe.com/8x28wQe73bmJ7J9bgL53O09">Start Lookout</a>
+      </div>
+    </div>
+
+    <div class="svc">
+      <div>
+        <div class="tag">Do it yourself · One-time</div>
+        <h3 style="margin-top:8px;">DIY Roadmap</h3>
+        <p>Your audit turned into a step-by-step plan you run yourself, in the order that matters, with one re-check 30 days later.</p>
+      </div>
+      <div class="side">
+        <div class="price">$297 <small>one-time</small></div>
+        <a class="btn" href="https://buy.stripe.com/cNi00k9QNfCZ2oPesX53O08">Get the Roadmap</a>
+      </div>
+    </div>
+
+    <div class="svc hero-card">
+      <div>
+        <div class="tag">Stay picked · Monthly</div>
+        <h3 style="margin-top:8px;">Found</h3>
+        <p>Found ($397/mo) includes Eve, RingBack&rsquo;s AI front desk: she answers missed calls by text, captures and qualifies the lead, and books the appointment on your calendar — alongside your monthly visibility re-check, fixes, and report.</p>
+      </div>
+      <div class="side">
+        <div class="price">$397<small>/mo</small></div>
+        <a class="btn" href="https://buy.stripe.com/9B6dRa4wt1M97J9gB553O05">Start Found</a>
+      </div>
+      <p class="note">Eve is included in Found — she is never an add-on or a separate line item. New here? The 14-day pilot comes first: Eve answers your actual missed calls on your own number for 14 days, free. If she earns it, Found starts at $297/mo, locked for your first 3 months, then $397/mo.</p>
+    </div>
+
+    <div class="svc">
+      <div>
+        <div class="tag">The full picture · One-time</div>
+        <h3 style="margin-top:8px;">Found &amp; Bookable Audit</h3>
+        <p>The full 90-point scorecard — 30 real customer questions across ChatGPT, Gemini, and Perplexity — with the fix list in the order that matters. Credited in full toward Foundation if you build with us.</p>
+      </div>
+      <div class="side">
+        <div class="price">$497 <small>one-time</small></div>
+        <a class="btn" href="https://buy.stripe.com/dRmcN61khaiF4wX84z53O00">Get the Audit</a>
+      </div>
+    </div>
+
+    <div class="svc">
+      <div>
+        <div class="tag">The build · One-time</div>
+        <h3 style="margin-top:8px;">Foundation</h3>
+        <p>We do the build for you: Google profile cleanup, ChatGPT profile claimed, booking rail installed, review engine started. The fix scope is agreed in writing before work starts.</p>
+      </div>
+      <div class="side">
+        <div class="price">$1,000 <small>one-time</small></div>
+        <a class="btn" href="https://buy.stripe.com/28E3cwd2ZcqNgfF5Wr53O07">Start Foundation</a>
+      </div>
+    </div>
+
+    <div class="inbox-note"><strong>Our guarantee is about the work, never the ranking.</strong> RingBack guarantees only its deliverables: the audit delivered, the fixes done, and Eve&rsquo;s line live and answering. We never guarantee rankings, how often an AI mentions you, or how many jobs you get — AI recommendations are controlled by the AI companies, not by us. A missed monthly deliverable waives that month&rsquo;s fee.</div>
+
+    <p class="fineprint">Not sure where you stand? Start with the free check — it arrives by email, runs automatically the moment you submit the form, and there&rsquo;s no pitch call unless you ask for one.</p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="brand">RingBack <span>Co.</span></div>
+    <p style="margin-top:8px;">RingBack Co. · San Luis Obispo, CA · Working with shops anywhere<br>
+    Found &amp; Bookable — for owner-run home-service shops.<br>
+    Email: getringbackco@gmail.com · Demo line: <a href="tel:+18057653761" style="color:var(--accent);">(805) 765-3761</a></p>
+    <p style="margin-top:14px;"><a href="index.html" style="color:var(--accent); font-weight:700;">Back to the homepage</a></p>
+    <p style="margin-top:14px; font-size:13px;">DRAFT — services &amp; pricing page for Roxy&rsquo;s approval · Nov 27, 2026 · NOT LIVE — the live site is unchanged.</p>
+  </div>
+</footer>
+
+</body>
+</html>
